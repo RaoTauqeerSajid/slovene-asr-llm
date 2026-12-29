@@ -1,0 +1,46 @@
+model,use,repository,revision
+GaMS-1B,rescoring,cjvt/GaMS-1B,1620a336e3317ba3fa56586995e46ea9fbadd407
+GaMS-2B,rescoring,cjvt/GaMS-2B,52394f018eb57191f02046bec9da21931ed1e4a5
+SlovenianGPT,rescoring,gordicaleksa/SlovenianGPT,7c2666ea3d9d195cb607f7a75f34420ea09a9e38
+GaMS-9B,rescoring,cjvt/GaMS-9B,369685debfeeacc055264b66cfc53e580b9b14a7
+Llama 3.1 8B,rescoring,meta-llama/Llama-3.1-8B,d04e592bb4f6aa9cfee91e2e20afa771667e1d4b
+EuroLLM-9B,rescoring,utter-project/EuroLLM-9B,41cbff50d11de071f84b2e4d49f03418d6fefb16
+Gemma 2 9B,rescoring,google/gemma-2-9b,33c193028431c2fde6c6e51f29e6f17b60cbfac6
+Gemma 3 12B,rescoring,google/gemma-3-12b-pt,295efb63d01a7017928f273a94ebb86105c9526f
+Gemma 2 27B,rescoring,google/gemma-2-27b,938270f5272feb02779b55c2bb2fffdd0f53ff0c
+Gemma 3 27B,rescoring,google/gemma-3-27b-pt,9fe3c4ebc93fbadb14913801536d022054ef11cc
+SloBERTa 2.0,masked rescoring,EMBEDDIA/sloberta,49db152a3bea54016773be3cce126a9b5ece88da
+"Gemma 2 9B, instruction-tuned",prompting,google/gemma-2-9b-it,11c9b309abf73637e4b6f9a3fa1e92e615547819
+"Gemma 3 12B, instruction-tuned",prompting,google/gemma-3-12b-it,96b6f1eccf38110c56df3a15bffe176da04bfd80
+"Gemma 3 27B, instruction-tuned",prompting,google/gemma-3-27b-it,005ad3404e59d6023443cb575daa05336842228a
+"Gemma 2 27B, instruction-tuned",prompting,google/gemma-2-27b-it,aaf20e6b9f4c0fcf043f6fb2a2068419086d77b0
+"GaMS-9B, instruction-tuned",prompting,cjvt/GaMS-9B-Instruct,292744023fa0b7ccc7ae2c3c885a67468e49fa03
+"EuroLLM-9B, instruction-tuned",prompting,utter-project/EuroLLM-9B-Instruct,f7ae2bc3bcbb538c0b93fa6cfbf388d9898b1ace
+"Llama 3.1 8B, instruction-tuned",prompting,meta-llama/Llama-3.1-8B-Instruct,0e9e39f249a16976918f6564b8830bc894c89659
+"GaMS-9B, two recognisers",mapping,aklemen/gams-9b-whisper-ctc-h2t,9ccc2bc19601afcc52578323e13f51773e4712f5
+"SlovenianGPT, one recogniser",mapping,aklemen/sloveniangpt-ctc-h2t-128-64,63ae1972c105ba179459851873bbe54e25daa0bc
+"SlovenianGPT, two recognisers",mapping,aklemen/sloveniangpt-whisper-ctc-h2t-128-64,0914cc4c86d0670ddb12c90768ffe9070e1fb9d0
+RSDO-DS2-ASR-E2E 2.0,main recogniser,"CLARIN.SI, hdl.handle.net/11356/1737",19727db747b2e3baf4548472a675b57fb7289389d2e3ec9e391e824c96cab97c
+"GaMS-9B, one recogniser",mapping,released files (adapter for cjvt/GaMS-9B),26ad876db69f1e6542e5f02a7fdb530e9c92d1cb2f198e40f4453b71bf188ea0
+Llama 3.1 70B,rescoring,meta-llama/Llama-3.1-70B,349b2ddb53ce8f2849a6c168a81980ab25258dac
+"Llama 3.3 70B, instruction-tuned",prompting,meta-llama/Llama-3.3-70B-Instruct,6f6073b423013f6a7d4d9f39144961bfbfbc386b
+GaMS3-12B,rescoring,cjvt/GaMS3-12B,386469211c9f9678748f43be393b4d17a09b0e48
+GaMS-27B,rescoring,cjvt/GaMS-27B,89c50d04695bd297f4589a4714c226464dd0b3f7
+Gemma 2 2B,rescoring,google/gemma-2-2b,c5ebcd40d208330abc697524c919956e692655cf
+Canary-1B-v2,second recogniser,nvidia/canary-1b-v2,d455706339a6b32e1aa40f82c713a482a0c938e2
+"GaMS3-12B, instruction-tuned",prompting,cjvt/GaMS3-12B-Instruct,1d0b27af5748784482600d24779409e7e1dc9adc
+Whisper large-v3,recogniser for comparison,openai/whisper-large-v3,06f233fe06e710322aca913c1bc4249a0d71fce1
+Parakeet-TDT-0.6B-v3,recogniser for comparison,nvidia/parakeet-tdt-0.6b-v3,541d1f99c6b0c3cd0b11a95167540bb8edefd82b
+conformer-ctc-gams-9b,speech-augmented LLM,aklemen/conformer-ctc-gams-9b,fe509873364075157b4d1feb20b43ed34e21dc9a
+conformer-ctc-sloveniangpt,speech-augmented LLM,aklemen/conformer-ctc-sloveniangpt,4955902836ccccbe11726e5a04db75087635298c
+conformer-gams-9b-adapter-4l,speech-augmented LLM,aklemen/conformer-gams-9b-adapter-4l,a9219783af4964982508d13e930b6b668b5fa9c1
+conformer-gams-9b-adapter-d2048,speech-augmented LLM,aklemen/conformer-gams-9b-adapter-d2048,74bcfd1b056e9a6e72bb943d56f5d7fb2edab235
+conformer-gams-9b-asr-frozen,speech-augmented LLM,aklemen/conformer-gams-9b-asr-frozen,4d0881edc35b19177ff62f25c596fbb7cf252f1a
+conformer-gams-9b-baseline,speech-augmented LLM,aklemen/conformer-gams-9b-baseline,caa059695400d2bf8f467aff4e5ddf9a0ef5ec4c
+conformer-gams-9b-baseline-20k,speech-augmented LLM,aklemen/conformer-gams-9b-baseline-20k,0cb44488ec3e3f7f66a88df584b16e287b459df9
+conformer-gams-9b-lora-qvko-mlp,speech-augmented LLM,aklemen/conformer-gams-9b-lora-qvko-mlp,9f4ee59700c9cff657ac6db9c9631e07cdb7a9d4
+conformer-gams-9b-lora-r16-a32,speech-augmented LLM,aklemen/conformer-gams-9b-lora-r16-a32,44592b99e5b6b224ad197dfd2e85320e35e69c67
+conformer-sloveniangpt-baseline,speech-augmented LLM,aklemen/conformer-sloveniangpt-baseline,c8402d101578bfc314ca2cb89e54aaeeaceabd01
+conformer-sloveniangpt-baseline-20k,speech-augmented LLM,aklemen/conformer-sloveniangpt-baseline-20k,a092c29d4905c91adc365d584464a72564d0f878
+OPT 1.3B,rescoring,facebook/opt-1.3b,3f5c25d0bc631cb57ac65913f76e22c2dfb61d62
+Mistral 7B,rescoring,mistralai/Mistral-7B-v0.1,27d67f1b5f57dc0953326b2601d68371d40ea8da

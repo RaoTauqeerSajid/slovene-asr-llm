@@ -1,0 +1,7 @@
+data,order,part,utterances,hours,words
+ctc-h2t,manifest order,training,430628,535.4165455555557,3862955
+ctc-h2t,manifest order,validation,22665,28.363425555555555,204198
+ctc-h2t,manifest order,all,453293,563.7799711111111,4067153
+whisper-ctc-h2t,manifest order,training,430628,535.608194722222,3863620
+whisper-ctc-h2t,manifest order,validation,22665,28.17177638888889,203533
+whisper-ctc-h2t,manifest order,all,453293,563.779971111111,4067153

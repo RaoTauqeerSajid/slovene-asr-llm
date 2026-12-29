@@ -1,0 +1,23 @@
+Wed Dec 23 23:53:17 UTC 2026
+ixh
+NVIDIA H100 80GB HBM3
+Model name:                              Intel(R) Xeon(R) Platinum 8480CL
+load of the node: 11.22 8.92 10.03
+Thu Dec 24 01:06:23 UTC 2026
+load of the node: 8.12 8.26 8.28
+Thu Dec 24 01:07:19 UTC 2026
+ixh
+NVIDIA H100 80GB HBM3
+Model name:                              Intel(R) Xeon(R) Platinum 8480CL
+load of the node: 8.06 8.19 8.25
+Thu Dec 24 01:07:31 UTC 2026
+load of the node: 8.78 8.34 8.30
+Thu Dec 24 10:04:13 UTC 2026
+ixh
+fourth round; load of the node: 14.74 13.10 13.40
+Fri Dec 25 21:07:47 UTC 2026
+ixh
+fifth round; load of the node: 25.26 23.28 22.22
+Fri Dec 25 21:25:16 UTC 2026
+ixh
+fifth round; load of the node: 23.92 22.94 22.92

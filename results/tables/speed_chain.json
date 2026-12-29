@@ -1,0 +1,14 @@
+{
+ "SlovenianGPT_fusion": {
+  "chain": 0.10222098900703713,
+  "stages": 0.10224621625420079,
+  "gpu_memory_gb": 17.250256896,
+  "jobs": 2
+ },
+ "SlovenianGPT": {
+  "chain": 0.10124100573011674,
+  "stages": 0.10171992352505028,
+  "gpu_memory_gb": 17.25418496,
+  "jobs": 2
+ }
+}
